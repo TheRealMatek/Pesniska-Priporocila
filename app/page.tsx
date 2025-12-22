@@ -1,5 +1,10 @@
-import { BookList } from "@/components/book-list"
+import { BookList } from "@/components/book-list";
+import { Suspense } from "react";
 
 export default function Page() {
-  return <BookList />
+  return (
+    <Suspense>
+      <BookList />
+    </Suspense>
+  );
 }
